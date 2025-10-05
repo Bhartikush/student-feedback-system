@@ -1,0 +1,67 @@
+/* General body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* App container */
+div#root {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #333333;
+}
+
+h2 {
+  color: #555555;
+  margin-top: 30px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Course list */
+.course-item {
+  padding: 10px 15px;
+  margin: 10px 0;
+  background-color: #eef3f8;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Feedback form */
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input, 
+form select, 
+form textarea {
+  padding: 8px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  width: 120px;
+  padding: 10px;
+  background-color: #4caf50;
